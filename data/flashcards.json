@@ -1,0 +1,702 @@
+[
+  {
+    "id": "v1",
+    "cat": "vocab",
+    "front": "Ubiquitous",
+    "back": "Present, appearing, or found everywhere.",
+    "example": "Smartphones have become ubiquitous in modern classrooms."
+  },
+  {
+    "id": "v2",
+    "cat": "vocab",
+    "front": "Nuanced",
+    "back": "Characterized by subtle shades of meaning or complexity.",
+    "example": "The historian offered a nuanced view of the treaty."
+  },
+  {
+    "id": "v3",
+    "cat": "vocab",
+    "front": "Pragmatic",
+    "back": "Dealing with things sensibly and realistically.",
+    "example": "They took a pragmatic approach to solving the budget shortfall."
+  },
+  {
+    "id": "v4",
+    "cat": "vocab",
+    "front": "Ameliorate",
+    "back": "To make something bad or unsatisfactory better.",
+    "example": "New policies aimed to ameliorate urban air quality."
+  },
+  {
+    "id": "v5",
+    "cat": "vocab",
+    "front": "Ephemeral",
+    "back": "Lasting for a very short time.",
+    "example": "Fame on social media can often be ephemeral."
+  },
+  {
+    "id": "v6",
+    "cat": "vocab",
+    "front": "Corroborate",
+    "back": "To confirm or give support to a statement or theory.",
+    "example": "Independent data helped corroborate the lab findings."
+  },
+  {
+    "id": "v7",
+    "cat": "vocab",
+    "front": "Mitigate",
+    "back": "To make less severe, serious, or painful.",
+    "example": "Planting trees helps mitigate the urban heat island effect."
+  },
+  {
+    "id": "v8",
+    "cat": "vocab",
+    "front": "Ambivalent",
+    "back": "Having mixed feelings or contradictory ideas.",
+    "example": "Voters were ambivalent about the proposed transit tax."
+  },
+  {
+    "id": "v9",
+    "cat": "vocab",
+    "front": "Lucid",
+    "back": "Expressed clearly; easy to understand.",
+    "example": "The textbook provides a lucid explanation of derivatives."
+  },
+  {
+    "id": "v10",
+    "cat": "vocab",
+    "front": "Bolster",
+    "back": "To support or strengthen.",
+    "example": "Additional citations will bolster your thesis statement."
+  },
+  {
+    "id": "m1",
+    "cat": "math",
+    "front": "Quadratic Formula",
+    "back": "x = (−b ± √(b² − 4ac)) / 2a",
+    "example": "Used to solve ax² + bx + c = 0."
+  },
+  {
+    "id": "m2",
+    "cat": "math",
+    "front": "Discriminant",
+    "back": "D = b² − 4ac",
+    "example": "D > 0: 2 real roots | D = 0: 1 root | D < 0: 0 real roots."
+  },
+  {
+    "id": "m3",
+    "cat": "math",
+    "front": "Sum of Roots (Quadratic)",
+    "back": "−b / a",
+    "example": "Product of roots is c / a for ax² + bx + c = 0."
+  },
+  {
+    "id": "m4",
+    "cat": "math",
+    "front": "Equation of a Circle",
+    "back": "(x − h)² + (y − k)² = r²",
+    "example": "Center is (h, k) and radius is r."
+  },
+  {
+    "id": "m5",
+    "cat": "math",
+    "front": "Vertex Form (Parabola)",
+    "back": "y = a(x − h)² + k",
+    "example": "Vertex is (h, k); axis of symmetry is x = h."
+  },
+  {
+    "id": "m6",
+    "cat": "math",
+    "front": "Slope Formula",
+    "back": "m = (y₂ − y₁) / (x₂ − x₁)",
+    "example": "Parallel slopes equal; perpendicular slopes are negative reciprocals."
+  },
+  {
+    "id": "m7",
+    "cat": "math",
+    "front": "Exponential Growth",
+    "back": "y = a(1 + r)ᵗ",
+    "example": "a = initial value, r = rate as decimal, t = time."
+  },
+  {
+    "id": "m8",
+    "cat": "math",
+    "front": "SOH-CAH-TOA",
+    "back": "sin = O/H, cos = A/H, tan = O/A",
+    "example": "Remember: sin(x) = cos(90° − x)."
+  },
+  {
+    "id": "m9",
+    "cat": "math",
+    "front": "Arc Length",
+    "back": "L = (θ / 360°) × 2πr",
+    "example": "Sector area = (θ / 360°) × πr²."
+  },
+  {
+    "id": "m10",
+    "cat": "math",
+    "front": "Percent Change",
+    "back": "((New − Old) / Old) × 100%",
+    "example": "Always divide by the original (Old) value."
+  },
+  {
+    "id": "v11",
+    "cat": "vocab",
+    "front": "Arduous",
+    "back": "Requiring great effort; difficult.",
+    "example": "The arduous expedition required careful preparation."
+  },
+  {
+    "id": "v12",
+    "cat": "vocab",
+    "front": "Disseminate",
+    "back": "To spread information widely.",
+    "example": "The team disseminated its findings through journals."
+  },
+  {
+    "id": "v13",
+    "cat": "vocab",
+    "front": "Delineate",
+    "back": "To describe or outline precisely.",
+    "example": "The report delineates three causes of the decline."
+  },
+  {
+    "id": "v14",
+    "cat": "vocab",
+    "front": "Inherent",
+    "back": "Existing as a natural or essential part.",
+    "example": "Uncertainty is inherent in long-term forecasts."
+  },
+  {
+    "id": "v15",
+    "cat": "vocab",
+    "front": "Inevitable",
+    "back": "Certain to happen; unavoidable.",
+    "example": "Some degree of revision was inevitable."
+  },
+  {
+    "id": "v16",
+    "cat": "vocab",
+    "front": "Obscure",
+    "back": "Not clear or easily understood; to conceal.",
+    "example": "The dense wording may obscure the author’s point."
+  },
+  {
+    "id": "v17",
+    "cat": "vocab",
+    "front": "Substantiate",
+    "back": "To support with evidence.",
+    "example": "Additional measurements substantiate the hypothesis."
+  },
+  {
+    "id": "v18",
+    "cat": "vocab",
+    "front": "Tentative",
+    "back": "Not certain; provisional.",
+    "example": "The committee reached a tentative agreement."
+  },
+  {
+    "id": "v19",
+    "cat": "vocab",
+    "front": "Pervasive",
+    "back": "Present or spreading throughout.",
+    "example": "Pervasive noise affected concentration."
+  },
+  {
+    "id": "v20",
+    "cat": "vocab",
+    "front": "Preclude",
+    "back": "To prevent or make impossible.",
+    "example": "A lack of data does not preclude further study."
+  },
+  {
+    "id": "v21",
+    "cat": "vocab",
+    "front": "Conspicuous",
+    "back": "Easily seen or noticed.",
+    "example": "A conspicuous change appeared in the final chart."
+  },
+  {
+    "id": "v22",
+    "cat": "vocab",
+    "front": "Austere",
+    "back": "Plain, strict, or without decoration.",
+    "example": "The building’s austere design uses few materials."
+  },
+  {
+    "id": "v23",
+    "cat": "vocab",
+    "front": "Ambiguous",
+    "back": "Open to more than one interpretation.",
+    "example": "The ambiguous statement prompted debate."
+  },
+  {
+    "id": "v24",
+    "cat": "vocab",
+    "front": "Concede",
+    "back": "To admit that something is true.",
+    "example": "The author concedes that the method has limits."
+  },
+  {
+    "id": "v25",
+    "cat": "vocab",
+    "front": "Divergent",
+    "back": "Moving or developing in different directions.",
+    "example": "The researchers proposed divergent explanations."
+  },
+  {
+    "id": "v26",
+    "cat": "vocab",
+    "front": "Empirical",
+    "back": "Based on observation or experiment.",
+    "example": "The claim requires empirical support."
+  },
+  {
+    "id": "v27",
+    "cat": "vocab",
+    "front": "Exacerbate",
+    "back": "To make a problem worse.",
+    "example": "Heavy rainfall can exacerbate erosion."
+  },
+  {
+    "id": "v28",
+    "cat": "vocab",
+    "front": "Impartial",
+    "back": "Fair; not favoring either side.",
+    "example": "An impartial review considered all the evidence."
+  },
+  {
+    "id": "v29",
+    "cat": "vocab",
+    "front": "Meticulous",
+    "back": "Very careful and precise.",
+    "example": "The meticulous notes recorded each measurement."
+  },
+  {
+    "id": "v30",
+    "cat": "vocab",
+    "front": "Resilient",
+    "back": "Able to recover quickly from difficulty.",
+    "example": "Resilient plants survived the dry season."
+  },
+  {
+    "id": "m11",
+    "cat": "math",
+    "front": "Difference of Squares",
+    "back": "a² − b² = (a − b)(a + b)",
+    "example": "Factor expressions such as x² − 25."
+  },
+  {
+    "id": "m12",
+    "cat": "math",
+    "front": "Slope-Intercept Form",
+    "back": "y = mx + b",
+    "example": "m is slope; b is the y-intercept."
+  },
+  {
+    "id": "m13",
+    "cat": "math",
+    "front": "Point-Slope Form",
+    "back": "y − y₁ = m(x − x₁)",
+    "example": "Use a known point and slope to write a line."
+  },
+  {
+    "id": "m14",
+    "cat": "math",
+    "front": "Distance Formula",
+    "back": "d = √((x₂−x₁)² + (y₂−y₁)²)",
+    "example": "Find the distance between two coordinate points."
+  },
+  {
+    "id": "m15",
+    "cat": "math",
+    "front": "Midpoint Formula",
+    "back": "((x₁+x₂)/2, (y₁+y₂)/2)",
+    "example": "Average the x-coordinates and y-coordinates separately."
+  },
+  {
+    "id": "m16",
+    "cat": "math",
+    "front": "Area of a Circle",
+    "back": "A = πr²",
+    "example": "Square the radius, then multiply by π."
+  },
+  {
+    "id": "m17",
+    "cat": "math",
+    "front": "Pythagorean Theorem",
+    "back": "a² + b² = c²",
+    "example": "For a right triangle, c is the hypotenuse."
+  },
+  {
+    "id": "m18",
+    "cat": "math",
+    "front": "Triangle Area",
+    "back": "A = ½bh",
+    "example": "b is the base and h is perpendicular height."
+  },
+  {
+    "id": "m19",
+    "cat": "math",
+    "front": "Volume of a Cylinder",
+    "back": "V = πr²h",
+    "example": "Area of the circular base times height."
+  },
+  {
+    "id": "m20",
+    "cat": "math",
+    "front": "Compound Interest",
+    "back": "A = P(1 + r/n)ⁿᵗ",
+    "example": "P principal; r annual rate; n compounds/year; t years."
+  },
+  {
+    "id": "m21",
+    "cat": "math",
+    "front": "Arithmetic Sequence",
+    "back": "aₙ = a₁ + (n−1)d",
+    "example": "d is the common difference."
+  },
+  {
+    "id": "m22",
+    "cat": "math",
+    "front": "Geometric Sequence",
+    "back": "aₙ = a₁rⁿ⁻¹",
+    "example": "r is the common ratio."
+  },
+  {
+    "id": "m23",
+    "cat": "math",
+    "front": "Probability",
+    "back": "P(event) = favorable outcomes / total outcomes",
+    "example": "Assumes equally likely outcomes."
+  },
+  {
+    "id": "m24",
+    "cat": "math",
+    "front": "Mean",
+    "back": "Mean = sum of values / number of values",
+    "example": "The mean is sensitive to extreme values."
+  },
+  {
+    "id": "m25",
+    "cat": "math",
+    "front": "Range",
+    "back": "Range = maximum − minimum",
+    "example": "A measure of spread in a data set."
+  },
+  {
+    "id": "m26",
+    "cat": "math",
+    "front": "Percent Multiplier",
+    "back": "New value = original × (1 ± rate)",
+    "example": "Use plus for an increase and minus for a decrease."
+  },
+  {
+    "id": "m27",
+    "cat": "math",
+    "front": "Interior Angle Sum",
+    "back": "(n − 2) × 180°",
+    "example": "For an n-sided polygon."
+  },
+  {
+    "id": "m28",
+    "cat": "math",
+    "front": "Circle Arc Length (Radians)",
+    "back": "s = rθ",
+    "example": "θ must be measured in radians."
+  },
+  {
+    "id": "m29",
+    "cat": "math",
+    "front": "Sector Area (Radians)",
+    "back": "A = ½r²θ",
+    "example": "θ must be measured in radians."
+  },
+  {
+    "id": "m30",
+    "cat": "math",
+    "front": "Exponent Product Rule",
+    "back": "aᵐ × aⁿ = aᵐ⁺ⁿ",
+    "example": "When multiplying like bases, add exponents."
+  },
+  {
+    "id": "r1",
+    "cat": "rw",
+    "front": "Main Idea",
+    "back": "Identify the central claim or overall point.",
+    "example": "Ask what the passage mainly communicates, not a minor detail."
+  },
+  {
+    "id": "r2",
+    "cat": "rw",
+    "front": "Textual Evidence",
+    "back": "Choose evidence that directly supports the stated claim.",
+    "example": "Prefer the most specific relevant detail from the passage."
+  },
+  {
+    "id": "r3",
+    "cat": "rw",
+    "front": "Inference",
+    "back": "Select a conclusion logically supported by the text.",
+    "example": "An inference must go beyond a quote but not exceed the evidence."
+  },
+  {
+    "id": "r4",
+    "cat": "rw",
+    "front": "Words in Context",
+    "back": "Use nearby clues to determine a word’s meaning.",
+    "example": "Substitute each option into the sentence and check the logic."
+  },
+  {
+    "id": "r5",
+    "cat": "rw",
+    "front": "Author’s Purpose",
+    "back": "Determine why the author included the passage or detail.",
+    "example": "Common purposes include explain, argue, illustrate, or compare."
+  },
+  {
+    "id": "r6",
+    "cat": "rw",
+    "front": "Text Structure",
+    "back": "Track how ideas and paragraphs relate.",
+    "example": "Look for contrast, cause-effect, chronology, or claim-evidence."
+  },
+  {
+    "id": "r7",
+    "cat": "rw",
+    "front": "Paired Texts",
+    "back": "Compare how two authors address a shared topic.",
+    "example": "Identify agreement, disagreement, and differences in emphasis."
+  },
+  {
+    "id": "r8",
+    "cat": "rw",
+    "front": "Data Interpretation",
+    "back": "Connect a chart or table to the passage’s claim.",
+    "example": "Check labels, units, trends, and the exact comparison asked."
+  },
+  {
+    "id": "r9",
+    "cat": "rw",
+    "front": "Transition: Contrast",
+    "back": "Use however, nevertheless, or in contrast for opposing ideas.",
+    "example": "A contrast transition signals a shift in direction."
+  },
+  {
+    "id": "r10",
+    "cat": "rw",
+    "front": "Transition: Cause and Effect",
+    "back": "Use therefore, consequently, or as a result.",
+    "example": "These transitions introduce an outcome or conclusion."
+  },
+  {
+    "id": "r11",
+    "cat": "rw",
+    "front": "Transition: Addition",
+    "back": "Use furthermore, moreover, or additionally.",
+    "example": "These transitions add a related point."
+  },
+  {
+    "id": "r12",
+    "cat": "rw",
+    "front": "Sentence Boundaries",
+    "back": "Separate independent clauses with a period or semicolon.",
+    "example": "A comma alone cannot join two independent clauses."
+  },
+  {
+    "id": "r13",
+    "cat": "rw",
+    "front": "Subject-Verb Agreement",
+    "back": "Make the verb agree with the grammatical subject.",
+    "example": "Ignore interrupting phrases between subject and verb."
+  },
+  {
+    "id": "r14",
+    "cat": "rw",
+    "front": "Pronoun Agreement",
+    "back": "Pronouns should clearly match their antecedents.",
+    "example": "Check number, person, and clarity."
+  },
+  {
+    "id": "r15",
+    "cat": "rw",
+    "front": "Modifier Placement",
+    "back": "Place descriptive phrases beside the words they modify.",
+    "example": "Avoid dangling introductory modifiers."
+  },
+  {
+    "id": "r16",
+    "cat": "rw",
+    "front": "Verb Tense Consistency",
+    "back": "Keep time relationships clear and logical.",
+    "example": "Use past perfect for an action completed before another past action."
+  },
+  {
+    "id": "r17",
+    "cat": "rw",
+    "front": "Commas in Lists",
+    "back": "Use commas to separate items in a series.",
+    "example": "Maintain parallel grammatical form across list items."
+  },
+  {
+    "id": "r18",
+    "cat": "rw",
+    "front": "Possessive Apostrophes",
+    "back": "Use apostrophes to show ownership or contraction.",
+    "example": "Its is possessive; it’s means it is or it has."
+  },
+  {
+    "id": "r19",
+    "cat": "rw",
+    "front": "Rhetorical Synthesis",
+    "back": "Select notes that meet the stated writing goal.",
+    "example": "Use only relevant notes and avoid unsupported claims."
+  },
+  {
+    "id": "r20",
+    "cat": "rw",
+    "front": "Precision and Concision",
+    "back": "Choose wording that is clear, exact, and economical.",
+    "example": "Avoid redundancy and vague expressions."
+  },
+  {
+    "id": "a1",
+    "cat": "algebra",
+    "front": "Linear Equation",
+    "back": "An equation whose variable has degree 1.",
+    "example": "Isolate the variable using inverse operations."
+  },
+  {
+    "id": "a2",
+    "cat": "algebra",
+    "front": "System of Equations",
+    "back": "A set of equations sharing variables.",
+    "example": "The solution satisfies every equation in the system."
+  },
+  {
+    "id": "a3",
+    "cat": "algebra",
+    "front": "Linear Inequality",
+    "back": "A comparison using <, >, ≤, or ≥.",
+    "example": "Reverse the inequality sign when multiplying or dividing by a negative."
+  },
+  {
+    "id": "a4",
+    "cat": "algebra",
+    "front": "Function Notation",
+    "back": "f(x) names the output for input x.",
+    "example": "Evaluate by substituting the input for x."
+  },
+  {
+    "id": "a5",
+    "cat": "algebra",
+    "front": "Y-Intercept",
+    "back": "The point where a graph crosses the y-axis.",
+    "example": "Set x = 0 to find the y-intercept."
+  },
+  {
+    "id": "a6",
+    "cat": "algebra",
+    "front": "Rate of Change",
+    "back": "Change in y divided by change in x.",
+    "example": "For a line, rate of change equals slope."
+  },
+  {
+    "id": "a7",
+    "cat": "algebra",
+    "front": "Equivalent Expressions",
+    "back": "Different forms with the same value for every valid input.",
+    "example": "Expand, factor, or combine like terms to compare."
+  },
+  {
+    "id": "a8",
+    "cat": "algebra",
+    "front": "Absolute Value",
+    "back": "Distance from zero on the number line.",
+    "example": "Absolute value is never negative."
+  },
+  {
+    "id": "a9",
+    "cat": "algebra",
+    "front": "Exponential Decay",
+    "back": "A quantity multiplied by a factor between 0 and 1.",
+    "example": "Model: y = a(1 − r)ᵗ."
+  },
+  {
+    "id": "a10",
+    "cat": "algebra",
+    "front": "Zeros of a Function",
+    "back": "Inputs that make the function’s output zero.",
+    "example": "Zeros appear as x-intercepts on the graph."
+  },
+  {
+    "id": "d1",
+    "cat": "data",
+    "front": "Median",
+    "back": "The middle value after sorting the data.",
+    "example": "For an even count, average the two middle values."
+  },
+  {
+    "id": "d2",
+    "cat": "data",
+    "front": "Standard Deviation",
+    "back": "A measure of how spread out data are around the mean.",
+    "example": "A larger standard deviation indicates greater spread."
+  },
+  {
+    "id": "d3",
+    "cat": "data",
+    "front": "Scatterplot Association",
+    "back": "A pattern showing how two variables change together.",
+    "example": "Association alone does not establish causation."
+  },
+  {
+    "id": "d4",
+    "cat": "data",
+    "front": "Line of Best Fit",
+    "back": "A line summarizing a linear trend in data.",
+    "example": "Use it to estimate, not guarantee, values."
+  },
+  {
+    "id": "d5",
+    "cat": "data",
+    "front": "Margin of Error",
+    "back": "A range reflecting sampling uncertainty.",
+    "example": "Larger samples often produce smaller margins of error."
+  },
+  {
+    "id": "g1",
+    "cat": "geometry",
+    "front": "Similar Triangles",
+    "back": "Triangles with equal corresponding angles and proportional sides.",
+    "example": "Corresponding side lengths share a constant scale factor."
+  },
+  {
+    "id": "g2",
+    "cat": "geometry",
+    "front": "Congruent Figures",
+    "back": "Figures with the same shape and size.",
+    "example": "All corresponding sides and angles are equal."
+  },
+  {
+    "id": "g3",
+    "cat": "geometry",
+    "front": "Complementary Angles",
+    "back": "Two angles whose measures sum to 90°.",
+    "example": "Each angle is the complement of the other."
+  },
+  {
+    "id": "g4",
+    "cat": "geometry",
+    "front": "Supplementary Angles",
+    "back": "Two angles whose measures sum to 180°.",
+    "example": "A linear pair is supplementary."
+  },
+  {
+    "id": "g5",
+    "cat": "geometry",
+    "front": "Tangent to a Circle",
+    "back": "A line touching a circle at exactly one point.",
+    "example": "The radius to the point of tangency is perpendicular to the tangent."
+  }
+]
